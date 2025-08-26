@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@keyframes moveBridge {
+  0% {
+    right: -100%;
+  }
+  100% {
+    right: 100%;
+  }
+}
+.animate-moveBridge {
+  animation: moveBridge 16s linear infinite;
+}
