@@ -7,12 +7,12 @@ import { FaXTwitter } from "react-icons/fa6";
 import { FaLinkedinIn } from "react-icons/fa";
 function Footer() {
   return (
-    <footer className="w-full  flex justify-center bg-[#181816] text-white pt-24 pb-8">
+    <footer className="w-full  flex justify-center bg-[#181816] text-white pt-24 pb-8  mt-20">
       <div className="w-[70%]">
         
         <div className="flex  flex-col md:flex-row md:justify-between gap-12 mb-20">
           
-          <div className=" bg-white/30  flex flex-col justify-center">
+          <div className=" flex flex-col justify-center">
             <div className= ' grid grid-cols-1 md:grid-cols-2 gap-8 mb-12'>
             <h2 className="text-5xl  font-bold mb-6 leading-tight">
               All-In-One<br />Social Media AI<br />for Online Growth

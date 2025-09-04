@@ -1,30 +1,25 @@
-
-
-import Hero from "./components/Hero";
-import Movablebridge from "./components/Movablebridge";
-import BridgePictures from "./components/BridgePictures";
-import YourShortcut from "./components/YourShortcut";
-import SocialMedia from "./components/SocialMedia";
-import Experience from "./components/Experience";
-import Serviceprice from "./components/Serviceprice";
-import Asked from "./components/Asked";
+import CreatingClips from "./components/CreatingClips";
+import Features from "./components/Features";
 import Footer from "./components/Footer";
-import Navbarr from "./components/Navbarr";
+import Hero from "./components/Hero";
+import Navbar from "./components/Navbar";
+import Readytotry from "./components/Readytotry";
+import VideoCart from "./components/VideoCart";
+
+
+
 
 
 export default function Home() {
   return (
     <div>
-      <Navbarr/>
-      <Hero/>
-      <Movablebridge/>
-      <BridgePictures/>
-      <YourShortcut/>
-      <SocialMedia/>
-      <Experience/>
-      <Serviceprice/>
-      <Asked/>
-      <Footer/>
+     <Navbar />
+     <Hero />
+     <VideoCart />
+     <CreatingClips />
+     <Features />
+     <Readytotry />
+     <Footer/>
     </div>
   );
 }

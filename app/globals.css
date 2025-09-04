@@ -11,3 +11,8 @@
 .animate-moveBridge {
   animation: moveBridge 16s linear infinite;
 }
+body{
+  background-color: #F9FAFB;
+  color: #0D9488;
+  font-family: 'Inter', sans-serif;
+}
