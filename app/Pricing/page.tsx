@@ -1,5 +1,5 @@
 import React from 'react'
-import Aaa from '@/app/components/props/Aaa'
+
 import PricingNeeds from './PricingNeeds'
 
 function page() {
@@ -12,7 +12,7 @@ function page() {
                 <p className='text-xl flex justify-center pt-5'> Get 15+ Social Media AI tools at the price of one.</p>
             </div>
             <div>
-              <Aaa/>
+              
               <PricingNeeds/>
             </div>
         </div>

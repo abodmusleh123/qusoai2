@@ -1,6 +1,6 @@
 import React from 'react'
-import Button from '../components/props/Button'
-import PricingTable from '../components/props/PricingTable'
+import Button from '../../components/props/Button'
+import PricingTable from '../../components/props/PricingTable'
 
 function PricingNeeds() {
   return (
